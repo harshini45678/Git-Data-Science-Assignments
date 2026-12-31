@@ -16,3 +16,4 @@ This repository contains practical assignments for Git, GitHub Actions, and a St
 - `feature_engineering.py` - creates or transforms input features for the model.
 - `train.py` - trains the student performance prediction model.
 - `predict.py` - uses a trained model to predict student performance.
+"Main branch update"
