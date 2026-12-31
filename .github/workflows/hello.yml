@@ -1,0 +1,17 @@
+name: First GitHub Actions Workflow
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: First message
+        run: echo "Hello from GitHub Actions!"
+      - name: Show date
+        run: date
